@@ -1,5 +1,7 @@
 # Cells as Attention States: Transcriptome-Wide Masked Diffusion with Linear Attention
 
+By Wenjie Fan*, Matevz Matjasec*, Manfred Claassen, Antonio Orvieto
+
 Modeling cellular responses to perturbations requires learning representations that integrate expression context across genes at broad transcriptomic coverage.
 We introduce MDLA, a masked discrete diffusion model over count tokens with linear attention.
 With linear attention, MDLA encodes each cell as a queryable state, the only channel through which its genes exchange context.
@@ -8,4 +10,4 @@ Pretrained on the CZ CELLxGENE Census and cell-line data, then frozen and read b
 We then cast generation as conditional flow matching in the space of this state; for perturbations, the flow is conditioned on the control and on the perturbation's effects in other cell lines.
 This approach outperforms the state of the art for conditional generation on Dentate Gyrus and perturbation prediction on Replogle--Nadig.
 
-(Preprint is coming in a few days!!)
+**Preprint forthcoming, December 2026.**
