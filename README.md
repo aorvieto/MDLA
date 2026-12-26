@@ -10,4 +10,6 @@ Pretrained on the CZ CELLxGENE Census and cell-line data, then frozen and read b
 We then cast generation as conditional flow matching in the space of this state; for perturbations, the flow is conditioned on the control and on the perturbation's effects in other cell lines.
 This approach outperforms the state of the art for conditional generation on Dentate Gyrus and perturbation prediction on Replogle--Nadig.
 
-**Preprint forthcoming, December 2026.**
+**Preprint (work in progress) attached to this repo.**
+CC BY 4.0: Creative Commons Attribution
+
